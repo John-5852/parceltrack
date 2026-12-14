@@ -6,7 +6,6 @@ RUN docker-php-ext-install pdo_mysql \
 WORKDIR /var/www/html
 COPY config.php functions.php index.php /var/www/html/
 COPY assets/ /var/www/html/assets/
-COPY partials/ /var/www/html/partials/
 COPY docker-entrypoint.sh /usr/local/bin/railway-entrypoint
 RUN chmod +x /usr/local/bin/railway-entrypoint
 
